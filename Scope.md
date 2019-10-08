@@ -1,9 +1,14 @@
 ## Purpose
+
 This repository contains all instructions for the implementation of Meningotype, a software tool the detects PCR fragments from WGS to infer N. meningiditis serogroup, porA-type, fetA-type and MLST.
 Interpretation and application of these results is detailed in the Interpretation section of this page.
 
 ## Input
-This .
+
+This tool takes as input assemblies (single or a list).
+
+## Output
+A tab-delimited file with SAMPLE ID, SEROGROUP, MLST, porA and fetA. Other types are not performed unless specified and these columns appear as a -
 
 ## Related MDU documents
 SOP/Form number	| Title 
