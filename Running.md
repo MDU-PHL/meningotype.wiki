@@ -10,6 +10,7 @@ However, for MDU use only Serotyping and finetyping are relevant.
 
 ## MDU use
 
+When running meningotype for MDU use a positive control must be included 9997-11111
 ```
 # include all genotypes
 $ meningotype --all NMA.fasta > out.tab
