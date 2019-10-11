@@ -1,1 +1,1 @@
-TO DO
+Refer to V0152 Validation and Verification Protocol for SOP MMS144.
