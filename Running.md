@@ -6,18 +6,9 @@
 - Finetyping (*porA*, *fetA*, *porB*)  
 - Bexsero antigen sequence typing (BAST) (*fHbp*, *NHBA*, *NadA*, *PorA*)
 
-## Quick start
+## MDU use
 
 ```
-# install
-$ pip install git+https://github.com/MDU-PHL/meningotype.git
-
-# just serotype
-$ meningotype NMA.fasta
-
-SAMPLE_ID  SEROGROUP  ctrA    MLST    PorA    FetA    PorB    fHbp    NHBA    NadA    BAST
-NMA.fasta  A          ctrA    -       -       -       -       -       -       -       -
-
 # include all genotypes
 $ meningotype --all NMA.fasta
 
@@ -36,61 +27,3 @@ X.fna      X          ctrA    181     5-1,10-1   F4-23   NEIS2020_509    391    
 Y.fna      Y          ctrA    23      5-2,10-1   F4-1    NEIS2020_67     25      7       0       228
 ```
 
-## Installation
-
-### Dependencies
-
-* [Python 2.7.x](https://www.python.org/)
-* [BioPython](http://biopython.org/)
-* [isPcr v33](http://hgwdev.cse.ucsc.edu/~kent/src/)
-* [NCBI BLAST+ >= 2.4](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
-* [mlst](https://github.com/tseemann/mlst)
-
-The simplest way to install dependencies is to use the Brew (MacOS) or
-Linuxbrew (Linux) packaging system. 
-
-```
-$ brew tap brewsci/bio
-$ brew install ispcr blast mlst
-```
-
-### Installing
-
-The easiest way of installing `meningotype` is using `pip`:
-```
-$ pip install --user git+https://github.com/MDU-PHL/meningotype.git
-```
- 
-The `--user` option will install the package locally, rather than in the global `python` directory. 
-
-Thus, by default, this will install the package in `$HOME/.local/`, and the executable in `$HOME/.local/bin/`. 
-To install the executable in a custom location (e.g., `$HOME/bin`), use the following:
-```
-$ pip install --install-option="--install-scripts=$HOME/bin" --user git+https://github.com/MDU-PHL/meningotype.git
-```
-
-To upgrade to a newer version: 
-```
-$ pip install --upgrade --install-option="--install-scripts=$HOME/bin" --user git+https://github.com/MDU-PHL/meningotype.git
-```
-
-### Testing
-
-Once installed, you can run the following to ensure `meningotype` is successfully working:
-
-    $ meningotype.py --test
-
-If everything works, you will see the following:
-
-```
-$ meningotype.py --test
-Running meningotype.py on test examples ... 
-$ meningotype.py A.fna B.fna C.fna W.fna X.fna Y.fna
-SAMPLE_ID	SEROGROUP	ctrA	MLST	PorA	FetA	PorB	fHbp	NHBA	NadA	BAST
-meningotype/test/A.fna	A	ctrA	-	-	-	-	-	-	-	-
-meningotype/test/B.fna	B	ctrA	-	-	-	-	-	-	-	-
-meningotype/test/C.fna	C	ctrA	-	-	-	-	-	-	-	-
-meningotype/test/W.fna	W	ctrA	-	-	-	-	-	-	-	-
-meningotype/test/X.fna	X	ctrA	-	-	-	-	-	-	-	-
-meningotype/test/Y.fna	Y	ctrA	-	-	-	-	-	-	-	-
-```
