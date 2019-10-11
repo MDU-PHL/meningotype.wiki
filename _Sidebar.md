@@ -8,7 +8,7 @@
 * [Interpretation][interp]
 * [Reporting][report]
 * [Risks][risks]
-* [Known issues][knownissues]
+* [Troubleshooting][knownissues]
 
 # Validation/Verification
 * [Protocol][protocol]
@@ -22,6 +22,6 @@
 [interp]: https://github.com/MDU-PHL/meningotype/wiki/Interpretation
 [report]: https://github.com/MDU-PHL/meningotype/wiki/Reporting
 [risks]: https://github.com/MDU-PHL/meningotype/wiki/Risks
-[knownissues]: https://github.com/MDU-PHL/meningotype/wiki/Known_Issues
+[knownissues]: https://github.com/MDU-PHL/meningotype/wiki/Troubleshooting
 [protocol]: https://github.com/MDU-PHL/meningotype/wiki/Protocol
 [valreport]: https://github.com/MDU-PHL/meningotype/wiki/Validation_Report
