@@ -1,0 +1,1 @@
+Version control is implemented on the MDU servers using git, and the hosting here on github allows for open/public code review.
