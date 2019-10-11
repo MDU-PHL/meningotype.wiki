@@ -1,3 +1,5 @@
+### Output
+
 Meningotype results are presented in a tabular format
 
 MDU sample ID|Item code|_N. meningitidis_ capsule group|PorA VR type|FetA VR type|
@@ -17,4 +19,7 @@ Sequence quality parameter/result|Expected result|
 Sequence data - depth|40X at a minimum|
 K-mer Identification|Species identification should be Neisseria meningitidis|
 Serogroup|Serogroup will not be detected if isolate is not encapsulated. However,some serotypes have high GC content and as a result do not sequence well across the capsule gene.|
-porA / fetA allele|Allele will not be assigned if gene(s) is missing or a novel allele is detected, however, this is rare.|
+
+### Troubleshooting
+
+In the event that `meningotype` returns no serogroup allele, this could be due to the absence of a capsule. However, it is also possible that sequencing across the site of the PCR product is of lower coverage and therefore not present in the assembly. This may be resolved by using additional tools including, but not limited to `blastn`, `bandage` or `ariba`. All of these tools allow for the identification of alleles that may span contig breaks that would result from low coverage across a gene.
