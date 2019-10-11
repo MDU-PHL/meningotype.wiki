@@ -1,0 +1,27 @@
+# Design and Development
+* [Deployment][deploy]
+* [Version Control][vercont]
+
+# SOP
+* [Scope][scope]
+* [Running][running]
+* [Interpretation][interp]
+* [Reporting][report]
+* [Risks][risks]
+* [Known issues][knownissues]
+
+# Validation/Verification
+* [Protocol][protocol]
+* [Validation Report][valreport]
+
+
+[deploy]: https://github.com/MDU-PHL/meningotype/wiki/Deploy
+[vercont]:https://github.com/MDU-PHL/meningotype/wiki/Version-Control
+[scope]: https://github.com/MDU-PHL/meningotype/wiki/Scope
+[running]: https://github.com/MDU-PHL/meningotype/wiki/Running
+[interp]: https://github.com/MDU-PHL/meningotype/wiki/Interpretation
+[report]: https://github.com/MDU-PHL/meningotype/wiki/Reporting
+[risks]: https://github.com/MDU-PHL/meningotype/wiki/Risks
+[knownissues]: https://github.com/MDU-PHL/meningotype/wiki/Known_Issues
+[protocol]: https://github.com/MDU-PHL/meningotype/wiki/Protocol
+[valreport]: https://github.com/MDU-PHL/meningotype/wiki/Validation_Report
