@@ -16,7 +16,7 @@
 * [Validation Report][valreport]
 
 [home]: https://github.com/MDU-PHL/meningotype/wiki/Home
-[deploy]: https://github.com/MDU-PHL/meningotype/wiki/Deploy
+[deploy]: https://github.com/MDU-PHL/meningotype/wiki/Deployment
 [vercont]:https://github.com/MDU-PHL/meningotype/wiki/Version-Control
 [scope]: https://github.com/MDU-PHL/meningotype/wiki/Scope
 [running]: https://github.com/MDU-PHL/meningotype/wiki/Running
