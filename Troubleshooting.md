@@ -1,0 +1,3 @@
+### Known Issue
+
+In the event that `meningotype` returns no serogroup allele, this could be due to the absence of a capsule. However, it is also possible that sequencing across the site of the PCR product is of lower coverage and therefore not present in the assembly. This may be resolved by using additional tools including, but not limited to `blastn`, `bandage` or `ariba`. All of these tools allow for the identification of alleles that may span contig breaks that would result from low coverage across a gene.
