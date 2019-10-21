@@ -6,7 +6,7 @@ Software tools are likely to be updated/improved as time passes, and the databas
 
 Reverification should be performed if:
 
-** The database which `meningotype` are dependent on are updated (`dupdate`)
+**The database which `meningotype` are dependent on are updated (`dupdate`)
 ** The assembler which is used to generate assemblers is upgraded (`aupdate`)
 ** Minor changes to `meningotype` which may impact running the tool.
 
