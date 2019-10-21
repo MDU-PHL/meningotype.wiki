@@ -20,10 +20,37 @@ Revalidation should be performed if:
 
 ### Running verification/validation
 
-1. Edit the `config.toml` file in the `meningotype` directory
-* Edit the path to verification if needed (this shouldn't be necessary)
+1. If reverifying `meningotype` because of an assembler update, compress existing assemblies into an archive and reassemble reads from verification isolates, outputing them into the reverification directory.
+
+2. Edit the `config.toml` file in the `meningotype` directory
+* Edit the path to verification if needed. This should only be necessary if performing revalidation.
 * Edit the verification type. This MUST be one of `mupdate` to reflect changes to `meningotype` code base, `aupdate` to reflect changes to the assembler used or `dupdate` to reflect changes to the databases.
-2. 
+
+3. In the `meningotype` directory
+```
+invoke run-verification
+```
+4. Inspect the results. If results reflect a positive outcome (ie everything passes), proceed to Writing verification document below. Otherwise use the results to identify and if resolve any problems with the new changes and return to step 1.
+
+### Writing verification document.
+1. Edit the `meningotype_config.yaml` in the `/home/khhor/dev/VALIDATION/MMS144/`
+* Check that paths to data and verification documents is accurate
+* If assembler is updated alter to reflect the assembler used.
+* Uncomment the types of results (and appendix) to reflect the verification type. More than one may be uncommented
+at a time ie Meningotyper_update and DB_update. REQUIRED
+* Add in a comma separated list of changes ie updated assembler to shovill v1.0.10, meningotype now outputs MLST. REQUIRED
+* Add in any other text that may be useful to describe the method of verification ie version of DB or assembler to `any_other_method_text`
+* Add in some discussion, ie this verification shows 100% concordance with validation date to `some_discussion_text`
+2. In the `meningotype` directory 
+```
+invoke write-verification
+```
+This will generate a word document that should can be downloaded for email and a config file to record all settings used to generate the document.
+3. If the verification/validation has been successful inform
+* Tag and push changes to meningotype to `github`
+* Anders Gonçalves DaSilva or Torsten Seemann so that the container can be updated
+* Inform MDDI that an update has occured
+* Inpsect verifcation document and email to MDDI, QUALITY and BIOINFORMATICS.
 
 ### Reverification isolates with expected results
 
