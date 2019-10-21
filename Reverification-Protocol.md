@@ -49,7 +49,7 @@ This will generate a word document that should can be downloaded for email and a
 
 3. If the verification/validation has been successful inform
 * Tag and push changes to meningotype to `github`
-* Anders Gonçalves DaSilva or Torsten Seemann so that the container can be updated
+* Inform Anders Gonçalves DaSilva or Torsten Seemann so that the container can be updated
 * Inform MDDI that an update has occured
 * Inpsect verifcation document and email to MDDI, QUALITY and BIOINFORMATICS.
 
