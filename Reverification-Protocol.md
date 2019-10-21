@@ -8,7 +8,7 @@ Reverification should be performed if:
 
 * The database which `meningotype` are dependent on are updated (`dupdate`)
 * The assembler which is used to generate assemblers is upgraded (`aupdate`)
-* Minor changes to `meningotype` which may impact running the tool.
+* Minor changes to `meningotype` which may impact running the tool (`mupdate`).
 
 
 ### Conditions for re-validation
@@ -40,7 +40,7 @@ invoke run-verification
 at a time ie Meningotyper_update and DB_update. REQUIRED
 * Add in a comma separated list of changes ie updated assembler to shovill v1.0.10, meningotype now outputs MLST. REQUIRED
 * Add in any other text that may be useful to describe the method of verification ie version of DB or assembler to `any_other_method_text`
-* Add in some discussion, ie this verification shows 100% concordance with validation date to `some_discussion_text`
+* Add in some discussion, ie this verification shows 100% concordance with validation data to `some_discussion_text`
 2. In the `meningotype` directory 
 ```
 invoke write-verification
