@@ -46,6 +46,7 @@ at a time ie Meningotyper_update and DB_update. REQUIRED
 invoke write-verification
 ```
 This will generate a word document that should can be downloaded for email and a config file to record all settings used to generate the document.
+
 3. If the verification/validation has been successful inform
 * Tag and push changes to meningotype to `github`
 * Anders Gonçalves DaSilva or Torsten Seemann so that the container can be updated
