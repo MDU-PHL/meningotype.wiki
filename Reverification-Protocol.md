@@ -1,6 +1,6 @@
 Software tools are likely to be updated/improved as time passes, and the database against which sequences are checked will become more complete as laboratories contribute more and more complete sequences. Occasionally these updates will necessitate changes to this pipeline.
 
-## Conditions for re-verification
+### Conditions for re-verification
 
 *Reverification* is performed on a small subset of assemblies used in the original validation. These can be found in `/home/khhor/dev/VALIDATION/MMS144/assemblies`.
 
@@ -11,13 +11,19 @@ Reverification should be performed if:
 * Minor changes to `meningotype` which may impact running the tool.
 
 
-## Conditions for re-validation
+### Conditions for re-validation
 
 *Revalidation* will be performed on all isolates included in the original validation. Additional isolates may be included in the revalidation set to test any new functionalities.
 Revalidation should be performed if:
 
 * Major changes are made to `meningotyper` that may impact the accuracy of serogroup, porA and/or fetA reporting.
 
+### Running verification/validation
+
+1. Edit the `config.toml` file in the `meningotype` directory
+* Edit the path to verification if needed (this shouldn't be necessary)
+* Edit the verification type. This MUST be one of `mupdate` to reflect changes to `meningotype` code base, `aupdate` to reflect changes to the assembler used or `dupdate` to reflect changes to the databases.
+2. 
 
 ### Reverification isolates with expected results
 
