@@ -12,7 +12,7 @@
 * [Troubleshooting][knownissues]
 
 # Validation/Verification
-* [Protocol][protocol]
+* [Reverification/revalidation Protocol][protocol]
 * [Validation Report][valreport]
 
 [home]: https://github.com/MDU-PHL/meningotype/wiki/Home
