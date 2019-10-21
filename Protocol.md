@@ -1,5 +1,9 @@
 Software tools are likely to be updated/improved as time passes, and the database against which sequences are checked will become more complete as laboratories contribute more and more complete sequences. Occasionally these updates will necessitate changes to this pipeline.
 
+*Reverification* is performed on a small subset of assemblies used in the original validation. These can be found in `/home/khhor/dev/VALIDATION/MMS144/assemblies`. *Revalidation* will be performed on all isolates included in the original validation. Guidelines for the choice of reverification vs revalidations are outlined below
+
+## Conditions for re-verification
+
 
 ### Reverification isolates with expected results
 
@@ -24,7 +28,7 @@ Dummy ID|Source|Year|PCR serotype|PorA|FetA|Comments|
 2999-00017|Human|2016|B|"P1.7-2,4"|F1-5||
 2999-00018|Human|2018|B|"P1.7-2,4"|F5-9||
 2999-00019|Human|2019|Y|"P1.5-1,10-1"|F4-1|Serotype unable to be determined by meningotype|
-2999-00020|Human|2019|W|"P1.5,2"|F1-1||
-2999-00021|Human|2019|B|"P1.5,2"|F1-1||
+2999-00020|Human|2019|W|"P1.5,2"|F1-1|Serotype unable to be determined by meningotype|
+2999-00021|Human|2019|B|"P1.5,2"|F1-1|Serotype unable to be determined by meningotype|
 2999-00022|Human|2019|W|"P1.5,2"|F1-1|Serotype unable to be determined by meningotype|
-2999-00023|Human|2019|B|"P1.18-1,3"|F1-5||
+2999-00023|Human|2019|B|"P1.18-1,3"|F1-5|Serotype unable to be determined by meningotype|
