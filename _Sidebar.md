@@ -24,5 +24,5 @@
 [report]: https://github.com/MDU-PHL/meningotype/wiki/Reporting
 [risks]: https://github.com/MDU-PHL/meningotype/wiki/Risks
 [knownissues]: https://github.com/MDU-PHL/meningotype/wiki/Troubleshooting
-[protocol]: https://github.com/MDU-PHL/meningotype/wiki/Protocol
+[protocol]: https://github.com/MDU-PHL/meningotype/wiki/Reverification-Protocol
 [valreport]: https://github.com/MDU-PHL/meningotype/wiki/Validation-Report
