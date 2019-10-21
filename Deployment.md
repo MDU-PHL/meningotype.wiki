@@ -1,3 +1,5 @@
+Any changes to meningotype code base should be pushed to the `MDU-PHL/meningotype` repo with a tag indicating versioning.
+
 # Update container
 
 If updates are made to underlying databases or code base of `meningotype` a user with sudo rights (Anders Gonçalves daSilva or Torsten Seemann) can re-build the singularity container:
